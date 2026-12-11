@@ -1,3 +1,7 @@
 - insert:
     - id: hello
       name: '/mnt/star/git_repos/ai/deepseek-harness/scratch-plugin/src/my-plugin.ts'
+      # name: './src/my-plugin.ts'
+      config:
+        greeting: 'Hi there'
+        maxRetries: 5
